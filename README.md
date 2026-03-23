@@ -44,7 +44,7 @@ z(t)      = (spread(t) − μ) / σ
 | `z > +Z_ENTRY` | Sell A / Buy B (`SHORT_A_LONG_B`) |
 | `z > −Z_EXIT` while LONG | Close — profit exit |
 | `z < +Z_EXIT` while SHORT | Close — profit exit |
-| `|z| > Z_STOPLOSS` | Close — stop-loss |
+| `\|z\| > Z_STOPLOSS` | Close — stop-loss |
 | `bars_held ≥ MAX_HOLDING_BARS` | Close — max hold time |
 
 Defaults: `Z_ENTRY=2.0`, `Z_EXIT=0.5`, `Z_STOPLOSS=4.0`.
