@@ -1,0 +1,9 @@
+# Python >= 3.12 required (uses zoneinfo stdlib, match syntax not used but
+# type-hint syntax requires 3.10+).
+# Pin to ~= (compatible release) to allow patch updates but block major bumps.
+kiteconnect~=4.2
+pandas~=2.2
+numpy~=1.26
+statsmodels~=0.14
+scipy~=1.12
+python-dotenv~=1.0

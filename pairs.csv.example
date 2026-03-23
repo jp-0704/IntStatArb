@@ -1,0 +1,20 @@
+# IndiStatArb pairs configuration
+# Columns: token_a,exchange_a,symbol_a,token_b,exchange_b,symbol_b,beta,half_life
+# token_a / token_b: Kite instrument tokens (from getInstruments())
+# beta: cointegrating vector coefficient (spread = log(P_a) - beta * log(P_b))
+# half_life: Ornstein-Uhlenbeck half-life in 5-min bars (from find_pairs.py)
+#
+# Find tokens for your symbols using:
+#   python3 python/fetch_historical.py --find-token NSE:TATASTEEL
+#
+token_a,exchange_a,symbol_a,token_b,exchange_b,symbol_b,beta,half_life
+#
+# Example pairs (tokens are illustrative — fetch real ones via find_tokens)
+# TATASTEEL NSE / TATASTEEL BSE
+884737,NSE,TATASTEEL,1346049,BSE,TATASTEEL,1.0,18.5
+#
+# HDFC BANK NSE / HDFC BANK BSE
+341249,NSE,HDFCBANK,500180,BSE,HDFCBANK,1.0,12.3
+#
+# TCS NSE / INFY NSE (sector pair — requires sector-adjusted beta)
+# 2953217,NSE,TCS,408065,NSE,INFY,1.12,31.7

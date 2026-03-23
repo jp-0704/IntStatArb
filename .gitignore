@@ -1,0 +1,49 @@
+# Build artifacts
+build/
+build_cov/
+*.o
+*.a
+*.so
+compile_commands.json
+
+# Secrets — never commit real credentials
+.env
+python/.env
+
+# Generated binaries
+statarb
+auth
+statarb_tests
+
+# Coverage data
+*.gcda
+*.gcno
+*.info
+coverage_html/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Claude Code internals
+.claude/
+
+# Session / temp files
+*.tmp
+*.session
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data (historical CSVs — can be large, regenerate with fetch_historical.py)
+data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
