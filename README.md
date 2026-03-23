@@ -1,4 +1,4 @@
-# IndiStatArb
+# Intraday Statistical Arbitrage Engine
 
 **Intraday statistical arbitrage engine for Indian equities (NSE/BSE), written in C++17 on top of the Zerodha Kite Connect API.**
 
