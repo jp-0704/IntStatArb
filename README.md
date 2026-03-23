@@ -1,6 +1,6 @@
 # Intraday Statistical Arbitrage Engine
 
-**Intraday statistical arbitrage engine for Indian equities (NSE/BSE), written in C++17 on top of the Zerodha Kite Connect API.**
+**Stat_Arb for Indian equities (NSE/BSE), written in C++17 on top of the Zerodha Kite Connect API.**
 
 Trades mean-reverting spread relationships between cointegrated equity pairs. All signal generation, risk management, and order execution live in C++. Python is strictly offline: pair discovery, cointegration testing, and beta estimation only.
 
